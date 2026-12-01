@@ -1,0 +1,49 @@
+work_dir: "D:/audiolibros-work"
+ffmpeg_path: "ffmpeg"          # o la ruta de ffmpeg.exe; también FFMPEG_PATH en .env
+idioma: "es"
+
+tts:
+  adaptador: "http"            # "http" | "cli" | "fake". Las pruebas usan fake.
+  http:
+    # Origen del servicio local, sin endpoint. El puerto aún no está documentado.
+    # Si base_url está vacío y puerto tiene valor, se usa http://127.0.0.1:puerto.
+    base_url:
+    puerto:
+    timeout_s: 120
+  cli:
+    comando: "python C:/ruta/al/modelo/infer.py --text-file {txt} --out {wav}"
+  voz: "narrador_1"
+  sample_rate: 24000           # se ajusta al modelo real
+  max_caracteres_fragmento: 300
+  reintentos: 3
+  descargar_modelo_al_terminar: true
+
+pausas_ms:
+  entre_frases: 300
+  entre_parrafos: 700
+  entre_capitulos: 2000
+
+audio:
+  loudness_lufs: -14           # ver nota en sección 9.3
+  true_peak_db: -1.5
+  lra: 11
+  formato_final: "m4a"         # AAC 192 kbps
+
+whisper:
+  modelo: "medium"             # probar "large-v3" si cabe en VRAM junto a nada más
+  compute_type: "int8_float16"
+  dispositivo: "cuda"
+
+video:
+  resolucion_largo: [1920, 1080]
+  resolucion_short: [1080, 1920]
+  fps: 25
+  codec: "h264_nvenc"          # "libx264" si no hay NVENC
+  duracion_loop_s: 30
+
+youtube:
+  privacidad_por_defecto: "private"
+  categoria_id: "27"           # Education; confirmar con videoCategories.list
+  idioma_por_defecto: "es"
+  contiene_medios_sinteticos: true   # status.containsSyntheticMedia, ver riesgos
+  notificar_suscriptores: false

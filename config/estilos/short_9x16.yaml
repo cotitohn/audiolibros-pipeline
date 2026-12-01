@@ -1,0 +1,17 @@
+# Short vertical 9:16. Valores de la sección 10 del plan técnico.
+# El margen vertical exacto no está cerrado en el plan ("un poco arriba del medio").
+resolucion: [1080, 1920]
+fuente: Montserrat ExtraBold
+color: "#FFFFFF"
+color_palabra_actual: "#FFD700"
+tamano_px_min: 96
+tamano_px_max: 110
+borde_px: 6
+borde_color: "#000000"
+sombra_px: 3
+posicion: "centro, un poco arriba del medio"
+margen_lateral_px: 80
+lineas_maximas: 3
+palabras_por_linea: "2 a 4"
+caracteres_por_linea: 18
+duracion_minima_s: 0.6
