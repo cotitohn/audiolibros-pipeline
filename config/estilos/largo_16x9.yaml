@@ -1,0 +1,18 @@
+# Video largo 16:9. Valores de la sección 10 del plan técnico.
+# El generador de subtítulos .ass llega en una fase posterior.
+resolucion: [1920, 1080]
+fuente: Montserrat
+peso: Bold
+tamano_px: 72
+color: "#FFFFFF"
+color_palabra_actual: "#FFD700"
+borde_px: 5
+borde_color: "#000000"
+sombra_px: 3
+alineacion_ass: 5
+margen_izquierdo_px: 160
+margen_derecho_px: 160
+margen_vertical_px: 60
+lineas_maximas: 2
+caracteres_por_linea: 38
+duracion_minima_s: 1.2

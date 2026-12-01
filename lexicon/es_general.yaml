@@ -1,0 +1,7 @@
+# Pronunciaciones para la narración en español.
+# La normalización que las aplica llega en la fase 1.
+# Solo están las abreviaturas que el plan nombra.
+abreviaturas:
+  "Sr.": "señor"
+  "Ud.": "usted"
+  "D.": "don"
